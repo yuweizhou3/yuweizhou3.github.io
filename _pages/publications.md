@@ -18,16 +18,17 @@ author_profile: true
 4. ["Finding Feasible Systems in the Presence of a Probability Constraint,"](https://ieeexplore.ieee.org/document/10838753) with T. Kim, S. Andradóttir, and S.-H. Kim. *Winter Simulation Conference (WSC)*, 2024, 3415-3422.
 5. ["Identifying the Best System in the Presence of Stochastic Constraints with Varying Thresholds,"](https://ieeexplore.ieee.org/abstract/document/9384097) with S. Andradóttir and S.-H. Kim. *Winter Simulation Conference (WSC)*, 2020, 2812-2820.
 
-## Working Papers
+## Working Papers/Projects
 1. ["Analysis and Improvement for Eviction Enforcement,"](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5149529) with B. Ata.
 2. ["Indifference-Zone Relaxation Procedures for Finding Feasible Systems,"](https://arxiv.org/abs/2509.04514) with S. Andradóttir, S.-H. Kim, and C. Park.
 3. ["Feasibility Determination for Subjective Probability Constraints,"](https://arxiv.org/abs/2605.27237) with T. Kim, S. Andradóttir, and S.-H. Kim.
 4. ["Food Waste in Omnichannel Grocery Retail: The Role of Buy Online and Pick Up In Store,"](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7682293) with J. Di and F. Gao.
 5. "A Spatial Queueing Framework for Resource Allocation with Strategic Customer Behavior," with B. Ata, J. Friedewald, Y. Hu, and C. Randa.
-6. "Optimal Geofencing for Spatially Distributed Demand in Food Pickup Operations," with J. Di and W. Zhang. 
-7. "Balancing Cost and Food Waste: Socially Responsible Inventory Management in Omnichannel Supermarkets," with S. Naeem, R. Parker, and W. Zhang.
-8. "Characterizing Feasibility-Optimality Tradeoffs via Ranking and Selection with Subjective Constraints," with S. Andradóttir and S.-H. Kim.
-9. "Improving Inspection Resource Allocation to Control Organizational Misconduct," with F. Petersen and R. Shah. 
+6. "Optimal Geofencing for Spatially Distributed Demand in Food Pickup Operations," with J. Di and W. Zhang.
+7. "Clean Slates and Lasting Scars: Assessing Reintegration and Policy Design under Colorado’s Clean Slate Act," with M. Zhang and Y. Lee. 
+8. "Balancing Cost and Food Waste: Socially Responsible Inventory Management in Omnichannel Supermarkets," with S. Naeem, R. Parker, and W. Zhang.
+9. "Characterizing Feasibility-Optimality Tradeoffs via Ranking and Selection with Subjective Constraints," with S. Andradóttir and S.-H. Kim.
+10. "Improving Inspection Resource Allocation to Control Organizational Misconduct," with F. Petersen and R. Shah. 
 
 
 
