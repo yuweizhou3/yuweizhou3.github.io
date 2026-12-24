@@ -24,7 +24,7 @@ author_profile: true
 3. ["Feasibility Determination for Subjective Probability Constraints,"](https://arxiv.org/abs/2605.27237) with T. Kim, S. Andradóttir, and S.-H. Kim.
 4. ["Food Waste in Omnichannel Grocery Retail: The Role of Buy Online and Pick Up In Store,"](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7682293) with J. Di and F. Gao.
 5. "A Spatial Queueing Framework for Resource Allocation with Strategic Customer Behavior," with B. Ata, J. Friedewald, Y. Hu, and C. Randa.
-6. "Optimal Geofencing for Spatially Distributed Demand in Food Pickup Operations," with J. Di and W. Zhang.
+6. "Design of Order Release for Food Pickup," with J. Di and W. Zhang.
 7. "Clean Slates and Lasting Scars: Assessing Reintegration and Policy Design under Colorado’s Clean Slate Act," with M. Zhang and Y. Lee. 
 8. "Balancing Cost and Food Waste: Socially Responsible Inventory Management in Omnichannel Supermarkets," with S. Naeem, R. Parker, and W. Zhang.
 9. "Characterizing Feasibility-Optimality Tradeoffs via Ranking and Selection with Subjective Constraints," with S. Andradóttir and S.-H. Kim.
